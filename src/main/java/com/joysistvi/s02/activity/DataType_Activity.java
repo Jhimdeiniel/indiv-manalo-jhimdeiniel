@@ -1,3 +1,4 @@
+
 package com.joysistvi.s02.activity;
 
 public class DataType_Activity {
@@ -28,6 +29,9 @@ public class DataType_Activity {
         // Double
         double gwa = 1.50;
 
+        // Price (Float)
+        float price = 99.99f;
+
         // String
         String name = "Jhim Deiniel Manalo";
         String course = "Bachelor of Science in Computer Science";
@@ -43,10 +47,10 @@ public class DataType_Activity {
         System.out.println("Contact Number: " + contactNumber);
         System.out.println("Weight: " + weight + " kg");
         System.out.println("GWA: " + gwa);
+        System.out.println("Price: " + price);
         System.out.println("Course Graduated: " + course);
         System.out.println("Hobby: " + hobby);
         System.out.println("Active Student: " + isActive);
-
 
     }
 }
