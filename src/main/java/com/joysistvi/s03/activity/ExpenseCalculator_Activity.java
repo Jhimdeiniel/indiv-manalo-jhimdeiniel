@@ -31,25 +31,19 @@ public class ExpenseCalculator_Activity {
 
         double remainingBalance = income - totalExpenses;
 
-        // Display Monthly Expense Breakdown
+
         System.out.println(dis1);
         System.out.println("         MONTHLY EXPENSE BREAKDOWN");
         System.out.println(dis1);
-
         System.out.printf("Monthly Income       : %.2f%n", income);
-
         System.out.println(dis2);
-
         System.out.printf("Food Allowance       : %.1f%%%n", foodAllowance);
         System.out.printf("Transportation       : %.1f%%%n", transportation);
         System.out.printf("Rent                 : %.1f%%%n", rent);
         System.out.printf("Utility Bill         : %.1f%%%n", utilityBill);
-
         System.out.println(dis2);
-
         System.out.printf("Total Expenses       : %.2f%n", totalExpenses);
         System.out.printf("Remaining Balance    : %.2f%n", remainingBalance);
-
         System.out.println(dis1);
     }
 }
