@@ -8,20 +8,60 @@ public class IfStatement {
 
         //Program that identifies if the grade equivalent letter
 
-        int grade = 102;
+        int grade = 108;
 
         String result = "";
 
-        if (grade >= 90){
+        if (grade < 0 || grade > 100) {
+            System.out.println("Invalid Grade");
+            return;
+        }
+
+        if (grade >= 90) {
             result = "A";
-        }else if(grade >= 80){
+        } else if (grade >= 80) {
             result = "B";
-        }else if(grade >= 75){
+        } else if (grade >= 75) {
             result = "C";
-        }else{
+        } else {
             result = "F";
         }
         System.out.println("GRADE : " + result);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+        int grade = 100;
+
+        String result = "";
+        //nested if statement
+        if (grade >= 0 && grade <= 100) {
+            if (grade >= 90) {
+                result = "A";
+            } else if (grade >= 80) {
+                result = "B";
+            } else if (grade >= 75) {
+                result = "C";
+            } else {
+                result = "F";
+            }
+            System.out.println("GRADE : " + result);
+        }else{
+            System.out.println("Invalid Grade");
+        }
+*/
 
         /*
 
