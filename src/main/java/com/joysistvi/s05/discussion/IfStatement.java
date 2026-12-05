@@ -8,7 +8,11 @@ public class IfStatement {
 
         //Program that identifies if the grade equivalent letter
 
-        int grade = 108;
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("ENTER GRADE : ");
+
+        int grade = scanner.nextInt();
 
         String result = "";
 
@@ -26,7 +30,7 @@ public class IfStatement {
         } else {
             result = "F";
         }
-        System.out.println("GRADE : " + result);
+        System.out.println("GRADE REMARKS : " + result);
 
 
 
