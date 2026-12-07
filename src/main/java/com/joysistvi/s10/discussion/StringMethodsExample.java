@@ -9,7 +9,7 @@ public class StringMethodsExample {
 
         Scanner scanner = new Scanner(System.in);
 
-        /*String text = "CodeGo Java Programming";
+        String text = "CodeGo Java Programming";
 
         // 1. contains() - Sinusuri kung may nakasaad na salita o teksto sa String.
         System.out.println("contains(): " + text.contains("Java"));
@@ -35,13 +35,13 @@ public class StringMethodsExample {
         System.out.println("toCharArray(): " + Arrays.toString(characters));
 
         // 8. valueOf() - Ginagawang String ang isang value tulad ng number.
-        System.out.println("valueOf(): " + String.valueOf(42));*/
+        System.out.println("valueOf(): " + String.valueOf(42));
 
 
 
-        // replace() method
+    /*    // replace() method
 
-        /*System.out.println();
+        *//*System.out.println();
         String fullName = "(Surname, First Name, Middle Initial)";
         String firstName = "";
         String middleInitial = "";
@@ -63,7 +63,7 @@ public class StringMethodsExample {
         fullName = fullName.replace("(Surname",lastName);
 
         System.out.println();
-        System.out.println("PLEASE VERIFY YOUR FULL NAME : " + fullName.toUpperCase());*/
+        System.out.println("PLEASE VERIFY YOUR FULL NAME : " + fullName.toUpperCase());*//*
 
 
         // valueOf() method
@@ -76,7 +76,7 @@ public class StringMethodsExample {
         String converted = String.valueOf(number);
         System.out.print("String Converted : ");
         System.out.println(converted + 10);
-
+*/
 
 
     }
