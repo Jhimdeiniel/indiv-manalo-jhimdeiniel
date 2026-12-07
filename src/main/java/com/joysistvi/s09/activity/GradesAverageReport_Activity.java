@@ -60,7 +60,7 @@ public class GradesAverageReport_Activity {
 
         System.out.printf("%-15s%n", "Average");
 
-        
+
         for (int i = 0; i < numberOfStudents; i++) {
 
             double total = 0;
