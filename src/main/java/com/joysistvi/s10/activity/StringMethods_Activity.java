@@ -85,13 +85,11 @@ public class StringMethods_Activity {
 
                     System.out.println();
 
-                    System.out.println("OUTPUT NOT CONVERTED TO STRING: "
-                            + (num1 + num2));
+                    System.out.println("OUTPUT NOT CONVERTED TO STRING: " + (num1 + num2));
 
                     String convert = String.valueOf(num2);
 
-                    System.out.println("OUTPUT CONVERTED TO STRING: "
-                            + num1 + convert);
+                    System.out.println("OUTPUT CONVERTED TO STRING: " + num1 + convert);
 
                     break;
                 }
@@ -101,7 +99,7 @@ public class StringMethods_Activity {
 
                     System.out.println("===== contains() METHOD =====");
 
-                    String names = "{ Jhim, Rafael, Angel, Jirah, John, Michael, Jake }";
+                    String names = " Jhim, Rafael, Angel, Jirah, John, Michael, Jake ";
 
                     System.out.println("LIST OF NAMES: " + names);
                     System.out.println();
@@ -268,16 +266,15 @@ public class StringMethods_Activity {
                     System.out.println("===== toCharArray() METHOD =====");
 
                     System.out.print("ENTER YOUR NICK NAME: ");
-                    String fullName = scanner.nextLine();
+                    String nickName = scanner.nextLine();
 
-                    char[] characters = fullName.toCharArray();
+                    char[] characters = nickName.toCharArray();
 
                     System.out.println("\n===== CHARACTER BREAKDOWN =====");
 
                     for (int i = 0; i < characters.length; i++) {
 
                         System.out.println("INDEX " + i + " : " + characters[i]);
-
                     }
 
                     System.out.println();
