@@ -9,7 +9,7 @@ public class MathMethods_Activity {
 
         Scanner scanner = new Scanner(System.in);
 
-        int choice;
+int choice;
 
         do {
 
@@ -95,6 +95,7 @@ public class MathMethods_Activity {
 
                 case 4:
 
+
                     // Kinukuha ang area ng square gamit ang side x side.
                     //
                     System.out.println("=== SQUARE AREA ===");
@@ -107,7 +108,7 @@ public class MathMethods_Activity {
                     System.out.println("--------------------------------------");
                     System.out.println("Garden Area: " + area + " square meters");
 
-                    break;
+break;
 
 
                 case 5:
@@ -171,7 +172,7 @@ public class MathMethods_Activity {
 
                 case 8:
 
-                    // Kinukuha kung ilang buong produkto ang mabibili sa budget.
+                    // bibilangin kung ilang product ang mabibili sa dipende sa budget budget.
                     System.out.println("=== PRODUCTS TO BUY ===");
 
                     System.out.print("Enter your budget: ");
@@ -268,6 +269,7 @@ public class MathMethods_Activity {
         } while (choice != 0);
 
         // Isinasara ang Scanner pagkatapos lumabas sa program.
+
         scanner.close();
 
     }
