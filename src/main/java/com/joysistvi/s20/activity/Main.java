@@ -29,7 +29,7 @@ public class Main {
 //        updateAlbum(1, "Updated Album", 2024, 1);
 //        searchAlbums("Mid");
        archiveAlbum(1);
-        viewAllArchivedAlbums();
+        viewArchivedAlbums();
 //        restoreAlbum(1);
 //        deleteAlbum(1);
 
@@ -41,7 +41,7 @@ public class Main {
 //        updateSong(1, "Updated Song", "Pop", "3:30", 1);
 //        searchSongs("Anti");
        archiveSong(1);
-        viewAllArchivedSongs();
+        viewArchivedSongs();
 //        restoreSong(1);
 //        deleteSong(1);
 
@@ -117,7 +117,7 @@ public class Main {
             } else {
                 System.out.println("\nNo artists was inserted.");
             }
-        } catch (Exception e) {
+        } catch (SQLException e) {
             System.out.println("Create Artist Error: " + e.getMessage());
         }
     }
@@ -418,7 +418,7 @@ public class Main {
 
 
     //  View archived albums
-    static void viewAllArchivedAlbums() {
+    static void viewArchivedAlbums() {
 
         String query = "SELECT albums.id, albums.name, albums.year, " +
                 "artists.name AS artist_name " +
@@ -686,7 +686,7 @@ public class Main {
 
 
     //  View archived songs
-    static void viewAllArchivedSongs() {
+    static void viewArchivedSongs() {
 
         String query = "SELECT songs.id, songs.title, songs.genre, " +
                 "songs.length, songs.is_archived, albums.name AS album_name " +
