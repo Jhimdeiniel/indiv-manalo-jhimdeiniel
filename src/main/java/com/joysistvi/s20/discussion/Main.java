@@ -372,7 +372,7 @@ public class Main {
 
 
     //  Search albums
-    static void searchAlbums(String keyword) {
+    static void searchAlbum(String keyword) {
 
         String query = "SELECT albums.id, albums.name, albums.year, " +
                 "artists.name AS artist_name " +
@@ -639,7 +639,7 @@ public class Main {
 
 
     //  Search songs
-    static void searchSongs(String keyword) {
+    static void searchSong(String keyword) {
 
         String query = "SELECT songs.id, songs.title, songs.genre, " +
                 "songs.length, albums.name AS album_name " +
