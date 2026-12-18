@@ -28,7 +28,7 @@ public class Main {
 //        updateAlbum(1, "Updated Album", 2024, 1);
 //        searchAlbums("Mid");
 //        archiveAlbum(1);
-//        viewArchivedAlbums();
+//        viewAllArchivedAlbums();
 //        restoreAlbum(1);
 //        deleteAlbum(1);
 
@@ -40,7 +40,7 @@ public class Main {
 //        updateSong(1, "Updated Song", "Pop", "3:30", 1);
 //        searchSongs("Anti");
 //        archiveSong(1);
-//        viewArchivedSongs();
+//        viewAllArchivedSongs();
 //        restoreSong(1);
 //        deleteSong(1);
 
@@ -417,7 +417,7 @@ public class Main {
 
 
     //  View archived albums
-    static void viewArchivedAlbums() {
+    static void viewAllArchivedAlbums() {
 
         String query = "SELECT albums.id, albums.name, albums.year, " +
                 "artists.name AS artist_name " +
@@ -685,7 +685,7 @@ public class Main {
 
 
     //  View archived songs
-    static void viewArchivedSongs() {
+    static void viewAllArchivedSongs() {
 
         String query = "SELECT songs.id, songs.title, songs.genre, " +
                 "songs.length, songs.is_archived, albums.name AS album_name " +
