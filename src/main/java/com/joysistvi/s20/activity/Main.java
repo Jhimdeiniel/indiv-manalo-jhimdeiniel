@@ -24,24 +24,24 @@ public class Main {
 
         // ALBUMS
 
-        viewAllAlbums();
+//        viewAllAlbums();
 //        createAlbum("Midnights", 2022, 1);
 //        updateAlbum(1, "Updated Album", 2024, 1);
 //        searchAlbums("Mid");
-//        archiveAlbum(1);
-//        viewAllArchivedAlbums();
+       archiveAlbum(1);
+        viewAllArchivedAlbums();
 //        restoreAlbum(1);
 //        deleteAlbum(1);
 
 
         // SONGS
 
-        viewAllSongs();
+//        viewAllSongs();
 //        createSong("Anti-Hero", "Pop", "3:20", 1);
 //        updateSong(1, "Updated Song", "Pop", "3:30", 1);
 //        searchSongs("Anti");
-//        archiveSong(1);
-//        viewAllArchivedSongs();
+       archiveSong(1);
+        viewAllArchivedSongs();
 //        restoreSong(1);
 //        deleteSong(1);
 
